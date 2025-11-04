@@ -1,2 +1,6 @@
 ADD
+<<<<<<< HEAD
 MUL
+=======
+SUB
+>>>>>>> feature/subtraction
